@@ -1,0 +1,67 @@
+.parent{
+    
+    position: relative;
+    width: 1500px ;
+    height: 2000px;
+    border: 1px solid black;
+    border-radius: 30px;
+    padding: 40px;
+    box-shadow: 0 4px 6px black;
+}
+.card-static{
+    background-color: #dcd6f7;
+   position: static;
+   border-radius: 20px;
+   text-align: center;
+   width:300px ;
+   height: 200px;
+   margin: 50px;
+}
+.card-relative{
+    background-color: #c1e1c1;
+ position: relative;
+   left: 20px;
+   top: 20px;
+   border-radius: 20px;
+   text-align: center;
+   height: 200px;
+   width: 300px;
+}
+.card-absolute{
+     background-color: #ffe4b5;
+   position: absolute;
+   right: 50px;
+   top: 60px;
+   border-radius: 20px;
+   text-align: center;
+   height: 200px;
+   width: 300px;
+   margin: 50px;
+}
+.card-fixed{
+     background-color: #ffb6b9;
+    position: fixed;
+   right: 10px;
+   bottom: 10px; 
+  text-align: center;
+   border-radius: 20px;
+   z-index: 1000;
+   width: 300px;
+   height: 200px;
+
+}
+ .card-sticky {
+    background-color: #b2f0e3;
+   position: sticky;
+   top: 15px;
+   border-radius: 20px;
+   margin: 50px;
+   text-align: center;
+   height: 10%;
+   width: 20%;
+ }
+.magic{
+    background-color: #c1e1c1;
+    text-align: center;
+    font-size: 50px;
+}
